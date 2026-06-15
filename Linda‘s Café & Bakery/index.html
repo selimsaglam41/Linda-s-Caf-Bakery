@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ===================== LOCAL SEO (Frankfurt) ===================== -->
+<title>Linda's Café & Bakery Frankfurt | Frische Bäckerei & Café im Hausener Weg</title>
+<meta name="description" content="Linda's Café & Bakery in Frankfurt am Main (Hausener Weg 37). Täglich frisch gebackenes Brot, hausgemachte Kuchen, Frühstück & Spezialitäten-Kaffee. Jetzt vorbeikommen oder reservieren!" />
+<meta name="keywords" content="Café Frankfurt, Bäckerei Frankfurt, Frühstück Frankfurt, Kuchen Frankfurt, Hausen, Kaffee Frankfurt, Linda's Café & Bakery" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Linda's Café & Bakery" />
+<link rel="canonical" href="https://lindas-cafe-bakery.de/" />
+
+<!-- Geo-Tags für lokale Suche -->
+<meta name="geo.region" content="DE-HE" />
+<meta name="geo.placename" content="Frankfurt am Main" />
+<meta name="geo.position" content="50.1276;8.6280" />
+<meta name="ICBM" content="50.1276, 8.6280" />
+
+<!-- Social-Media-Vorschau (Open Graph) -->
+<meta property="og:type" content="restaurant.restaurant" />
+<meta property="og:title" content="Linda's Café & Bakery Frankfurt – Täglich frisch gebacken" />
+<meta property="og:description" content="Frische Bäckerei & gemütliches Café im Hausener Weg 37, Frankfurt. Brot, Kuchen, Frühstück & Spezialitäten-Kaffee." />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:url" content="https://lindas-cafe-bakery.de/" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80&fit=crop" />
+
+<!-- ===================== SCHRIFTEN (Google Fonts) ===================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Favicon als Inline-SVG-Weizenähre (kein Emoji, kein externer Request) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C66B3D' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22V8'/><path d='M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z'/><path d='M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z'/><path d='M12 13c-2 0-3.5-1.5-3.5-3.5C10.5 9.5 12 11 12 13z'/><path d='M12 13c2 0 3.5-1.5 3.5-3.5C13.5 9.5 12 11 12 13z'/><path d='M12 18c-2 0-3.5-1.5-3.5-3.5C10.5 14.5 12 16 12 18z'/><path d='M12 18c2 0 3.5-1.5 3.5-3.5C13.5 14.5 12 16 12 18z'/></svg>" />
+
+<style>
+/* =======================================================================
+   LINDA'S CAFÉ & BAKERY – Komplettes Stylesheet (mobile-first)
+   Farbwelt: Teig-Creme, Espresso, Terracotta (Kruste), Pistazien-Salbei
+   Regel: KEINE Emojis – echte Unsplash-Fotos + Inline-SVG-Icons
+   ======================================================================= */
+
+/* ---------- Farb- & Design-Variablen (zentral änderbar) ---------- */
+:root {
+  --creme: #FBF5EC;        /* Heller Teig-Hintergrund */
+  --creme-dunkel: #F2E7D5; /* Etwas dunkleres Creme für Abschnitte */
+  --espresso: #33241B;     /* Dunkler Text / dunkle Flächen */
+  --espresso-soft: #5A4636;/* Weicheres Braun für Fließtext */
+  --terracotta: #C66B3D;   /* Haupt-Akzent (Brotkruste) */
+  --terracotta-dunkel: #A9542C;
+  --pistazie: #7E8F5B;     /* Zweit-Akzent (frisch/grün) */
+  --pistazie-dunkel: #65754A;
+  --weiss: #FFFFFF;
+  --schatten: 0 14px 40px rgba(51, 36, 27, 0.12);
+  --schatten-klein: 0 6px 18px rgba(51, 36, 27, 0.10);
+  --radius: 20px;
+  --max-breite: 1180px;
+}
+
+/* ---------- Grund-Reset ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Manrope', system-ui, sans-serif;
+  background: var(--creme);
+  color: var(--espresso-soft);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: var(--espresso);
+  line-height: 1.15;
+  font-weight: 600;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+/* ---------- Wiederverwendbare Hilfsklassen ---------- */
+.container { width: 100%; max-width: var(--max-breite); margin: 0 auto; padding: 0 22px; }
+.section { padding: 72px 0; }
+.akzent { color: var(--terracotta); }
+.gruen { color: var(--pistazie); }
+
+/* Kleiner Vor-Titel über jeder Überschrift */
+.kicker {
+  display: inline-block;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 14px;
+}
+.section-titel { font-size: clamp(1.9rem, 6vw, 3rem); margin-bottom: 18px; }
+.section-text { font-size: 1.05rem; max-width: 640px; }
+.zentriert { text-align: center; }
+.zentriert .section-text { margin-left: auto; margin-right: auto; }
+
+/* ---------- Buttons (mit Inline-SVG-Icon) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  white-space: nowrap;
+}
+.btn svg { width: 18px; height: 18px; }
+.btn-primaer { background: var(--terracotta); color: var(--weiss); box-shadow: var(--schatten-klein); }
+.btn-primaer:hover { background: var(--terracotta-dunkel); transform: translateY(-3px); box-shadow: var(--schatten); }
+.btn-sekundaer { background: transparent; color: var(--espresso); border-color: var(--espresso); }
+.btn-sekundaer:hover { background: var(--espresso); color: var(--creme); transform: translateY(-3px); }
+
+/* =======================================================================
+   HEADER / NAVIGATION (sticky)
+   ======================================================================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(251, 245, 236, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(51, 36, 27, 0.08);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+.logo { display: flex; align-items: center; gap: 9px; font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; color: var(--espresso); }
+.logo svg { width: 26px; height: 26px; color: var(--terracotta); }
+
+/* Desktop-Menü zunächst versteckt (mobile-first) */
+.nav-links { display: none; }
+.nav-cta { display: none; }
+
+/* Mobiler Menü-Button (Hamburger) */
+.menu-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.menu-btn span { width: 26px; height: 2px; background: var(--espresso); border-radius: 2px; transition: 0.3s; }
+.menu-btn.aktiv span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-btn.aktiv span:nth-child(2) { opacity: 0; }
+.menu-btn.aktiv span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobiles ausklappbares Menü */
+.mobile-menu {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  right: 0;
+  background: var(--creme);
+  box-shadow: var(--schatten);
+  padding: 20px 22px 30px;
+  transform: translateY(-150%);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 99;
+}
+.mobile-menu.offen { transform: translateY(0); }
+.mobile-menu a { display: block; padding: 14px 0; font-weight: 600; font-size: 1.1rem; color: var(--espresso); border-bottom: 1px solid rgba(51,36,27,0.08); }
+.mobile-menu .btn { width: 100%; justify-content: center; margin-top: 18px; }
+
+/* =======================================================================
+   HERO
+   ======================================================================= */
+.hero {
+  position: relative;
+  background:
+    radial-gradient(circle at 80% 10%, rgba(126, 143, 91, 0.18), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(198, 107, 61, 0.16), transparent 45%),
+    var(--creme);
+  padding: 56px 0 40px;
+  overflow: hidden;
+}
+.hero-inner { display: grid; gap: 36px; align-items: center; }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--weiss);
+  border: 1px solid rgba(51,36,27,0.08);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: var(--schatten-klein);
+  margin-bottom: 22px;
+}
+.hero-badge .punkt { width: 9px; height: 9px; border-radius: 50%; background: var(--pistazie); box-shadow: 0 0 0 4px rgba(126,143,91,0.25); }
+.hero h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); margin-bottom: 20px; }
+.hero h1 em { font-style: italic; color: var(--terracotta); }
+.hero p.lead { font-size: 1.15rem; max-width: 520px; margin-bottom: 30px; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Hero-Faktenleiste mit SVG-Icons */
+.hero-fakten { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 36px; }
+.hero-fakt { display: flex; align-items: center; gap: 11px; }
+.hero-fakt svg { width: 30px; height: 30px; color: var(--terracotta); flex-shrink: 0; }
+.hero-fakt strong { display: block; font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--espresso); line-height: 1.2; }
+.hero-fakt span { font-size: 0.82rem; }
+
+/* Hero-Bild (echtes Foto) mit Dampf-Animation + Stempel-Badge (Signature) */
+.hero-visual {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: 30px;
+  box-shadow: var(--schatten);
+  overflow: hidden;
+}
+.hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Aufsteigender Ofen-/Kaffeedampf über dem Foto */
+.dampf { position: absolute; bottom: 42%; left: 50%; width: 14px; height: 70px; z-index: 2; pointer-events: none; }
+.dampf span {
+  position: absolute;
+  bottom: 0;
+  width: 12px; height: 12px;
+  background: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  filter: blur(4px);
+  animation: aufsteigen 4s infinite ease-in;
+}
+.dampf span:nth-child(1) { left: -16px; animation-delay: 0s; }
+.dampf span:nth-child(2) { left: 0;   animation-delay: 1.2s; }
+.dampf span:nth-child(3) { left: 16px; animation-delay: 2.4s; }
+@keyframes aufsteigen {
+  0%   { transform: translateY(0) scale(1);   opacity: 0; }
+  20%  { opacity: 0.8; }
+  100% { transform: translateY(-80px) scale(2.2); opacity: 0; }
+}
+
+/* Rotierender Stempel-Badge "Täglich frisch gebacken" (Signature-Element) */
+.stempel {
+  position: absolute;
+  bottom: -22px; right: -10px;
+  width: 116px; height: 116px;
+  z-index: 3;
+}
+.stempel > svg { width: 100%; height: 100%; animation: drehen 18s linear infinite; }
+.stempel .mitte {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.stempel .mitte svg { width: 34px; height: 34px; color: var(--creme); }
+@keyframes drehen { to { transform: rotate(360deg); } }
+
+/* =======================================================================
+   WEIZENÄHREN-TRENNER (Signature-Element zwischen Sektionen)
+   ======================================================================= */
+.trenner { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 8px 0; }
+.trenner .linie { height: 1px; width: 60px; background: linear-gradient(90deg, transparent, var(--terracotta)); }
+.trenner .linie.rechts { background: linear-gradient(90deg, var(--terracotta), transparent); }
+.trenner svg { width: 30px; height: 30px; color: var(--terracotta); }
+
+/* =======================================================================
+   ANGEBOT / "WAS WIR BACKEN"
+   ======================================================================= */
+.bg-creme { background: var(--creme-dunkel); }
+.angebot-grid { display: grid; gap: 22px; margin-top: 44px; }
+.angebot-karte {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  box-shadow: var(--schatten-klein);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(51,36,27,0.05);
+}
+.angebot-karte:hover { transform: translateY(-8px); box-shadow: var(--schatten); }
+.angebot-karte .icon {
+  width: 60px; height: 60px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--creme);
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+.angebot-karte .icon svg { width: 30px; height: 30px; color: var(--terracotta); }
+.angebot-karte h3 { font-size: 1.35rem; margin-bottom: 10px; }
+.angebot-karte p { font-size: 0.98rem; }
+
+/* =======================================================================
+   ÜBER UNS
+   ======================================================================= */
+.ueber-grid { display: grid; gap: 40px; align-items: center; }
+.ueber-visual {
+  aspect-ratio: 1 / 1;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: var(--schatten);
+  position: relative;
+}
+.ueber-visual img { width: 100%; height: 100%; object-fit: cover; }
+.ueber-text h2 { margin-bottom: 18px; }
+.ueber-werte { display: grid; gap: 16px; margin-top: 26px; }
+.ueber-wert { display: flex; gap: 14px; align-items: flex-start; }
+.ueber-wert .haken {
+  flex-shrink: 0;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--pistazie);
+  color: var(--weiss);
+  display: flex; align-items: center; justify-content: center;
+}
+.ueber-wert .haken svg { width: 16px; height: 16px; }
+.ueber-wert strong { color: var(--espresso); display: block; }
+
+/* =======================================================================
+   GALERIE (echte Fotos)
+   ======================================================================= */
+.galerie-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; }
+.galerie-bild {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--schatten-klein);
+}
+.galerie-bild img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+.galerie-bild:hover img { transform: scale(1.07); }
+.galerie-bild::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(51,36,27,0.6), transparent 55%);
+}
+.galerie-bild span.label {
+  position: absolute; bottom: 12px; left: 14px; z-index: 2;
+  font-family: 'Manrope', sans-serif; font-size: 0.85rem; font-weight: 700;
+  color: var(--weiss); text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* =======================================================================
+   ÖFFNUNGSZEITEN & STANDORT
+   ======================================================================= */
+.standort-grid { display: grid; gap: 30px; }
+.zeiten-box, .karte-box {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  box-shadow: var(--schatten-klein);
+  border: 1px solid rgba(51,36,27,0.05);
+}
+.zeiten-box h3, .karte-box h3 { font-size: 1.4rem; margin-bottom: 22px; display: flex; align-items: center; gap: 10px; }
+.zeiten-box h3 svg, .karte-box h3 svg { width: 22px; height: 22px; color: var(--terracotta); }
+.zeit-zeile { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed rgba(51,36,27,0.12); }
+.zeit-zeile:last-child { border-bottom: none; }
+.zeit-zeile .tag { font-weight: 600; color: var(--espresso); }
+.zeit-zeile .heute { color: var(--terracotta); font-weight: 700; }
+.adresse-zeile { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 16px; }
+.adresse-zeile .ico { flex-shrink: 0; color: var(--terracotta); margin-top: 3px; }
+.adresse-zeile .ico svg { width: 19px; height: 19px; }
+.karte-box iframe { width: 100%; height: 230px; border: 0; border-radius: 14px; margin-top: 6px; }
+
+/* =======================================================================
+   BEWERTUNGEN
+   ======================================================================= */
+.reviews-grid { display: grid; gap: 22px; margin-top: 44px; }
+.review-karte {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  padding: 30px 28px;
+  box-shadow: var(--schatten-klein);
+  border: 1px solid rgba(51,36,27,0.05);
+}
+.review-karte .sterne { display: flex; gap: 3px; margin-bottom: 14px; }
+.review-karte .sterne svg { width: 18px; height: 18px; color: #E0A92E; fill: #E0A92E; }
+.review-karte p { font-style: italic; margin-bottom: 18px; }
+.review-autor { display: flex; align-items: center; gap: 12px; }
+.review-autor .avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--pistazie); color: var(--weiss);
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+.review-autor strong { color: var(--espresso); font-size: 0.95rem; }
+.review-autor span { font-size: 0.82rem; }
+
+/* =======================================================================
+   KONTAKT / CTA-ABSCHLUSS
+   ======================================================================= */
+.cta-final {
+  background: var(--espresso);
+  border-radius: 30px;
+  padding: 50px 28px;
+  text-align: center;
+  color: var(--creme);
+  position: relative;
+  overflow: hidden;
+}
+.cta-final::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(198,107,61,0.35), transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(126,143,91,0.3), transparent 50%);
+}
+.cta-final > * { position: relative; z-index: 2; }
+.cta-final h2 { color: var(--creme); font-size: clamp(1.8rem, 6vw, 2.8rem); margin-bottom: 16px; }
+.cta-final p { color: rgba(251,245,236,0.85); max-width: 480px; margin: 0 auto 30px; }
+.cta-final .btn-sekundaer { color: var(--creme); border-color: var(--creme); }
+.cta-final .btn-sekundaer:hover { background: var(--creme); color: var(--espresso); }
+.cta-buttons { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+/* =======================================================================
+   FOOTER
+   ======================================================================= */
+footer { background: #2A1D15; color: rgba(251,245,236,0.75); padding: 54px 0 30px; }
+.footer-grid { display: grid; gap: 34px; margin-bottom: 36px; }
+.footer-spalte h4 { color: var(--creme); font-family: 'Manrope', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 16px; letter-spacing: 0.02em; }
+.footer-spalte p, .footer-spalte a { font-size: 0.95rem; line-height: 1.9; }
+.footer-spalte a:hover { color: var(--terracotta); }
+.footer-logo { font-family: 'Fraunces', serif; font-size: 1.35rem; color: var(--creme); margin-bottom: 14px; display: flex; align-items: center; gap: 9px; }
+.footer-logo svg { width: 26px; height: 26px; color: var(--terracotta); }
+.footer-unten {
+  border-top: 1px solid rgba(251,245,236,0.12);
+  padding-top: 22px;
+  display: flex; flex-direction: column; gap: 10px;
+  font-size: 0.85rem; text-align: center;
+}
+.footer-unten a { color: var(--creme); font-weight: 600; }
+.footer-unten a:hover { color: var(--terracotta); }
+
+/* =======================================================================
+   WHATSAPP-BUTTON (fix unten rechts)
+   ======================================================================= */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 22px; right: 22px;
+  width: 58px; height: 58px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 24px rgba(37,211,102,0.45);
+  z-index: 200;
+  transition: transform 0.3s ease;
+  animation: pulsieren 2.4s infinite;
+}
+.whatsapp-btn:hover { transform: scale(1.1); }
+.whatsapp-btn svg { width: 32px; height: 32px; fill: #fff; }
+@keyframes pulsieren {
+  0%   { box-shadow: 0 8px 24px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0.5); }
+  70%  { box-shadow: 0 8px 24px rgba(37,211,102,0.45), 0 0 0 16px rgba(37,211,102,0); }
+  100% { box-shadow: 0 8px 24px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0); }
+}
+
+/* =======================================================================
+   SCROLL-REVEAL (Elemente blenden sanft ein)
+   ======================================================================= */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.sichtbar { opacity: 1; transform: translateY(0); }
+
+/* =======================================================================
+   DESKTOP-ANPASSUNGEN (ab 768px / 980px) – mobile-first Aufbau
+   ======================================================================= */
+@media (min-width: 768px) {
+  .section { padding: 96px 0; }
+  .angebot-grid { grid-template-columns: repeat(2, 1fr); }
+  .galerie-grid { grid-template-columns: repeat(4, 1fr); }
+  .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+  .standort-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.4fr; }
+  .footer-unten { flex-direction: row; justify-content: space-between; text-align: left; }
+}
+
+@media (min-width: 980px) {
+  /* Desktop-Navigation einblenden, Hamburger ausblenden */
+  .menu-btn { display: none; }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a { font-weight: 600; font-size: 0.98rem; color: var(--espresso-soft); transition: color 0.2s; }
+  .nav-links a:hover { color: var(--terracotta); }
+  .nav-cta { display: inline-flex; }
+
+  .hero { padding: 80px 0 60px; }
+  .hero-inner { grid-template-columns: 1.05fr 0.95fr; }
+  .angebot-grid { grid-template-columns: repeat(4, 1fr); }
+  .ueber-grid { grid-template-columns: 0.9fr 1.1fr; }
+}
+
+/* Bewegung reduzieren für Nutzer mit entsprechender Einstellung */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===================== HEADER / NAVIGATION ===================== -->
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">
+      <!-- Inline-SVG Weizenähre statt Emoji -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z"/><path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z"/><path d="M12 13c-2 0-3.5-1.5-3.5-3.5C10.5 9.5 12 11 12 13z"/><path d="M12 13c2 0 3.5-1.5 3.5-3.5C13.5 9.5 12 11 12 13z"/><path d="M12 18c-2 0-3.5-1.5-3.5-3.5C10.5 14.5 12 16 12 18z"/><path d="M12 18c2 0 3.5-1.5 3.5-3.5C13.5 14.5 12 16 12 18z"/></svg>
+      Linda's Café &amp; Bakery
+    </a>
+
+    <!-- Desktop-Menü -->
+    <nav class="nav-links">
+      <a href="#angebot">Angebot</a>
+      <a href="#ueber">Über uns</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#standort">Öffnungszeiten</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+4969000000" class="btn btn-primaer nav-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Anrufen
+    </a>
+
+    <!-- Mobiler Hamburger-Button -->
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobiles Menü (klappt aus) -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#angebot">Angebot</a>
+    <a href="#ueber">Über uns</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#standort">Öffnungszeiten</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="tel:+4969000000" class="btn btn-primaer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Jetzt anrufen
+    </a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text reveal">
+      <span class="hero-badge"><span class="punkt"></span> Heute geöffnet · Täglich frisch gebacken</span>
+      <h1>Frisch aus dem Ofen,<br /><em>mitten in Frankfurt.</em></h1>
+      <p class="lead">Knuspriges Brot, hausgemachte Kuchen und richtig guter Kaffee – im Hausener Weg backen wir jeden Morgen mit Liebe für euch. Kommt vorbei und macht es euch gemütlich.</p>
+      <div class="hero-cta">
+        <a href="#angebot" class="btn btn-primaer">Unser Angebot ansehen</a>
+        <a href="#standort" class="btn btn-sekundaer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          So findet ihr uns
+        </a>
+      </div>
+      <div class="hero-fakten">
+        <div class="hero-fakt">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span><strong>Ab 07:00</strong>Für euch geöffnet</span>
+        </div>
+        <div class="hero-fakt">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z"/><path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z"/><path d="M12 14c-2 0-3.5-1.5-3.5-3.5C10.5 11 12 12.5 12 14z"/><path d="M12 14c2 0 3.5-1.5 3.5-3.5C13.5 11 12 12.5 12 14z"/></svg>
+          <span><strong>Eigene</strong>Backstube</span>
+        </div>
+        <div class="hero-fakt">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          <span><strong>Barista</strong>Spezialitäten-Kaffee</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero-Bild: echtes Unsplash-Foto + Dampf-Animation + Stempel-Badge -->
+    <div class="hero-visual reveal">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&q=80&fit=crop"
+           alt="Frisch gebackene Brotlaibe aus der Backstube von Linda's Café & Bakery" loading="lazy" />
+      <div class="dampf"><span></span><span></span><span></span></div>
+      <div class="stempel">
+        <svg viewBox="0 0 116 116" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="kreis" d="M58,58 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+          </defs>
+          <circle cx="58" cy="58" r="55" fill="#33241B" />
+          <circle cx="58" cy="58" r="46" fill="none" stroke="#C66B3D" stroke-width="1.5" stroke-dasharray="3 4" />
+          <text fill="#FBF5EC" font-family="Manrope, sans-serif" font-size="11" font-weight="700" letter-spacing="2">
+            <textPath href="#kreis" startOffset="0">• TÄGLICH FRISCH GEBACKEN • SEIT MORGENS •</textPath>
+          </text>
+        </svg>
+        <!-- Weizen-SVG in der Mitte statt Emoji -->
+        <div class="mitte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z"/><path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z"/><path d="M12 13c-2 0-3.5-1.5-3.5-3.5C10.5 9.5 12 11 12 13z"/><path d="M12 13c2 0 3.5-1.5 3.5-3.5C13.5 9.5 12 11 12 13z"/><path d="M12 18c-2 0-3.5-1.5-3.5-3.5C10.5 14.5 12 16 12 18z"/><path d="M12 18c2 0 3.5-1.5 3.5-3.5C13.5 14.5 12 16 12 18z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Weizenähren-Trenner -->
+<div class="container">
+  <div class="trenner">
+    <span class="linie"></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z"/><path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z"/><path d="M12 13c-2 0-3.5-1.5-3.5-3.5C10.5 9.5 12 11 12 13z"/><path d="M12 13c2 0 3.5-1.5 3.5-3.5C13.5 9.5 12 11 12 13z"/><path d="M12 18c-2 0-3.5-1.5-3.5-3.5C10.5 14.5 12 16 12 18z"/><path d="M12 18c2 0 3.5-1.5 3.5-3.5C13.5 14.5 12 16 12 18z"/></svg>
+    <span class="linie rechts"></span>
+  </div>
+</div>
+
+<!-- ===================== ANGEBOT / WAS WIR BACKEN ===================== -->
+<section class="section" id="angebot">
+  <div class="container">
+    <div class="zentriert reveal">
+      <span class="kicker">Unser Angebot</span>
+      <h2 class="section-titel">Was bei uns aus dem Ofen kommt</h2>
+      <p class="section-text">Vom knusprigen Sauerteigbrot bis zur Tasse Spezialitäten-Kaffee – alles handgemacht, alles mit Liebe.</p>
+    </div>
+
+    <div class="angebot-grid">
+      <div class="angebot-karte reveal">
+        <div class="icon">
+          <!-- Brot-Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4c0 1.1-.9 2-2 2v6a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-6a2 2 0 0 1-2-2z"/><path d="M9 13v5M14 13v5"/></svg>
+        </div>
+        <h3>Frisches Brot</h3>
+        <p>Sauerteig, Roggen, Dinkel &amp; Brötchen – jeden Morgen frisch aus unserer eigenen Backstube.</p>
+      </div>
+      <div class="angebot-karte reveal">
+        <div class="icon">
+          <!-- Kuchen-Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7"/><path d="M3 21h18"/><path d="M4 15s1.2-1 4-1 4 1 4 1 1.2-1 4-1 4 1 4 1"/><path d="M8 12V8M12 12V8M16 12V8"/><path d="M8 8a1 1 0 1 0 0-2M12 8a1 1 0 1 0 0-2M16 8a1 1 0 1 0 0-2"/></svg>
+        </div>
+        <h3>Kuchen &amp; Torten</h3>
+        <p>Hausgemachte Kuchen, saftige Torten und feines Gebäck für jeden süßen Moment.</p>
+      </div>
+      <div class="angebot-karte reveal">
+        <div class="icon">
+          <!-- Kaffee-Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3>Spezialitäten-Kaffee</h3>
+        <p>Cappuccino, Flat White &amp; Co. von freundlichen Baristas – perfekt zum Verweilen.</p>
+      </div>
+      <div class="angebot-karte reveal">
+        <div class="icon">
+          <!-- Frühstück / Sonnenaufgang-Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/><line x1="23" y1="22" x2="1" y2="22"/><polyline points="8 6 12 2 16 6"/></svg>
+        </div>
+        <h3>Frühstück</h3>
+        <p>Croissants, herzhafte Frühstücksteller und frische Säfte – der beste Start in den Tag.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÜBER UNS ===================== -->
+<section class="section bg-creme" id="ueber">
+  <div class="container ueber-grid">
+    <div class="ueber-visual reveal">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80&fit=crop"
+           alt="Bäckerin knetet frischen Teig in der Backstube" loading="lazy" />
+    </div>
+    <div class="ueber-text reveal">
+      <span class="kicker">Über uns</span>
+      <h2 class="section-titel">Eine kleine Backstube mit großem Herz</h2>
+      <p class="section-text">Bei Linda's Café &amp; Bakery dreht sich alles um ehrliches Handwerk. Wir stehen früh auf, damit ihr morgens warmes Brot und duftendes Gebäck bekommt. Unser Café im Hausener Weg ist der gemütliche Treffpunkt im Viertel – ob für einen schnellen Kaffee oder ein entspanntes Frühstück.</p>
+      <div class="ueber-werte">
+        <div class="ueber-wert">
+          <span class="haken"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Eigene Backstube</strong>Alles frisch vor Ort gebacken – keine Massenware.</span>
+        </div>
+        <div class="ueber-wert">
+          <span class="haken"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Regionale Zutaten</strong>Wir setzen auf Qualität aus der Region.</span>
+        </div>
+        <div class="ueber-wert">
+          <span class="haken"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Gemütliches Ambiente</strong>Zum Bleiben, Plaudern und Genießen gemacht.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERIE (echte Fotos) ===================== -->
+<section class="section" id="galerie">
+  <div class="container">
+    <div class="zentriert reveal">
+      <span class="kicker">Galerie</span>
+      <h2 class="section-titel">Ein kleiner Vorgeschmack</h2>
+      <p class="section-text">Frische Backwaren, warmer Kaffee und ein Ort zum Wohlfühlen.</p>
+    </div>
+    <div class="galerie-grid">
+      <div class="galerie-bild reveal">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80&fit=crop" alt="Frische Croissants" loading="lazy" />
+        <span class="label">Croissants</span>
+      </div>
+      <div class="galerie-bild reveal">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80&fit=crop" alt="Buntes süßes Gebäck und Macarons" loading="lazy" />
+        <span class="label">Süßes Gebäck</span>
+      </div>
+      <div class="galerie-bild reveal">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80&fit=crop" alt="Cappuccino mit Latte-Art" loading="lazy" />
+        <span class="label">Barista-Kaffee</span>
+      </div>
+      <div class="galerie-bild reveal">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600&q=80&fit=crop" alt="Frischer Kuchen des Tages" loading="lazy" />
+        <span class="label">Kuchen des Tages</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÖFFNUNGSZEITEN & STANDORT ===================== -->
+<section class="section bg-creme" id="standort">
+  <div class="container">
+    <div class="zentriert reveal">
+      <span class="kicker">Besuch uns</span>
+      <h2 class="section-titel">Öffnungszeiten &amp; Standort</h2>
+      <p class="section-text">Mitten in Frankfurt-Hausen – wir freuen uns auf euren Besuch.</p>
+    </div>
+
+    <div class="standort-grid" style="margin-top:44px;">
+      <!-- Öffnungszeiten (TODO: echte Zeiten bestätigen) -->
+      <div class="zeiten-box reveal">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Öffnungszeiten
+        </h3>
+        <div class="zeit-zeile"><span class="tag">Montag – Freitag</span><span>07:00 – 18:00</span></div>
+        <div class="zeit-zeile"><span class="tag">Samstag</span><span>07:30 – 16:00</span></div>
+        <div class="zeit-zeile"><span class="tag">Sonntag</span><span>08:00 – 14:00</span></div>
+        <div class="zeit-zeile"><span class="tag">Feiertage</span><span>nach Aushang</span></div>
+      </div>
+
+      <!-- Adresse + Karte -->
+      <div class="karte-box reveal">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          So findet ihr uns
+        </h3>
+        <div class="adresse-zeile">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+          <span><strong style="color:var(--espresso)">Linda's Café &amp; Bakery</strong><br />Hausener Weg 37<br />60488 Frankfurt am Main</span>
+        </div>
+        <div class="adresse-zeile">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <a href="tel:+4969000000">069 / 000 000 00</a>
+        </div>
+        <!-- Google Maps Einbettung (Adresse als Suchparameter, kein API-Key nötig) -->
+        <iframe
+          src="https://maps.google.com/maps?q=Hausener%20Weg%2037%2C%2060488%20Frankfurt%20am%20Main&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Standort Linda's Café & Bakery auf Google Maps"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BEWERTUNGEN ===================== -->
+<section class="section" id="bewertungen">
+  <div class="container">
+    <div class="zentriert reveal">
+      <span class="kicker">Was Gäste sagen</span>
+      <h2 class="section-titel">Lieblingsplatz im Viertel</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-karte reveal">
+        <div class="sterne">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+        </div>
+        <p>„Das beste Sauerteigbrot in Frankfurt! Und der Kaffee ist ein Traum. Komme jeden Morgen vorbei."</p>
+        <div class="review-autor"><span class="avatar">S</span><div><strong>Sarah M.</strong><br /><span>Frankfurt-Hausen</span></div></div>
+      </div>
+      <div class="review-karte reveal">
+        <div class="sterne">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+        </div>
+        <p>„Super gemütlich, herzliches Team und die Croissants sind unschlagbar frisch. Klare Empfehlung!"</p>
+        <div class="review-autor"><span class="avatar">D</span><div><strong>Daniel K.</strong><br /><span>Google-Bewertung</span></div></div>
+      </div>
+      <div class="review-karte reveal">
+        <div class="sterne">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15 9 22 9.3 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.3 9 9"/></svg>
+        </div>
+        <p>„Mein Lieblings-Café fürs Wochenend-Frühstück. Alles hausgemacht, man schmeckt die Liebe."</p>
+        <div class="review-autor"><span class="avatar">A</span><div><strong>Aylin T.</strong><br /><span>Stammgast</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KONTAKT / CTA ===================== -->
+<section class="section" id="kontakt">
+  <div class="container">
+    <div class="cta-final reveal">
+      <h2>Hunger auf etwas Frisches?</h2>
+      <p>Kommt vorbei, ruft an oder schreibt uns per WhatsApp – wir backen schon.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/4915000000000?text=Hallo%20Linda's%20Café%20%26%20Bakery!%20Ich%20habe%20eine%20Frage%3A" class="btn btn-primaer" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp schreiben
+        </a>
+        <a href="tel:+4969000000" class="btn btn-sekundaer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          069 / 000 000 00
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-spalte">
+        <div class="footer-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8z"/><path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8z"/><path d="M12 13c-2 0-3.5-1.5-3.5-3.5C10.5 9.5 12 11 12 13z"/><path d="M12 13c2 0 3.5-1.5 3.5-3.5C13.5 9.5 12 11 12 13z"/><path d="M12 18c-2 0-3.5-1.5-3.5-3.5C10.5 14.5 12 16 12 18z"/><path d="M12 18c2 0 3.5-1.5 3.5-3.5C13.5 14.5 12 16 12 18z"/></svg>
+          Linda's Café &amp; Bakery
+        </div>
+        <p>Eure handwerkliche Bäckerei &amp; gemütliches Café im Herzen von Frankfurt-Hausen. Täglich frisch gebacken.</p>
+      </div>
+      <div class="footer-spalte">
+        <h4>Seiten</h4>
+        <p>
+          <a href="#angebot">Angebot</a><br />
+          <a href="#ueber">Über uns</a><br />
+          <a href="#galerie">Galerie</a><br />
+          <a href="#standort">Öffnungszeiten</a>
+        </p>
+      </div>
+      <div class="footer-spalte">
+        <h4>Kontakt</h4>
+        <p>
+          Hausener Weg 37<br />
+          60488 Frankfurt a. M.<br />
+          <a href="tel:+4969000000">069 / 000 000 00</a><br />
+          <a href="https://wa.me/4915000000000" target="_blank" rel="noopener">WhatsApp</a>
+        </p>
+      </div>
+      <div class="footer-spalte">
+        <h4>Öffnungszeiten</h4>
+        <p>
+          Mo – Fr: 07:00 – 18:00<br />
+          Sa: 07:30 – 16:00<br />
+          So: 08:00 – 14:00
+        </p>
+      </div>
+    </div>
+    <div class="footer-unten">
+      <span>© 2026 Linda's Café &amp; Bakery · Alle Rechte vorbehalten.</span>
+      <span><a href="impressum.html">Impressum &amp; Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== WHATSAPP-BUTTON (fix unten rechts) ===================== -->
+<a href="https://wa.me/4915000000000?text=Hallo%20Linda's%20Café%20%26%20Bakery!%20Ich%20habe%20eine%20Frage%3A"
+   class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp Chat öffnen">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<!-- ===================== SCHEMA.ORG – LocalBusiness / Bakery ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Linda's Café & Bakery",
+  "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80&fit=crop",
+  "@id": "https://lindas-cafe-bakery.de/",
+  "url": "https://lindas-cafe-bakery.de/",
+  "telephone": "+4969000000",
+  "priceRange": "€€",
+  "servesCuisine": ["Bäckerei", "Café", "Frühstück", "Kuchen"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hausener Weg 37",
+    "addressLocality": "Frankfurt am Main",
+    "postalCode": "60488",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.1276,
+    "longitude": 8.6280
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:30", "closes": "16:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "14:00" }
+  ]
+}
+</script>
+
+<!-- ===================== JAVASCRIPT ===================== -->
+<script>
+/* ---------- 1) Mobiles Menü öffnen/schließen ---------- */
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+
+menuBtn.addEventListener('click', () => {
+  menuBtn.classList.toggle('aktiv');
+  mobileMenu.classList.toggle('offen');
+});
+
+// Beim Klick auf einen Menü-Link schließt das Menü wieder
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    menuBtn.classList.remove('aktiv');
+    mobileMenu.classList.remove('offen');
+  });
+});
+
+/* ---------- 2) Scroll-Reveal: Elemente sanft einblenden ---------- */
+const reveals = document.querySelectorAll('.reveal');
+const beobachter = new IntersectionObserver((eintraege) => {
+  eintraege.forEach(eintrag => {
+    if (eintrag.isIntersecting) {
+      eintrag.target.classList.add('sichtbar');
+      beobachter.unobserve(eintrag.target); // nur einmal animieren
+    }
+  });
+}, { threshold: 0.12 });
+
+reveals.forEach(el => beobachter.observe(el));
+
+/* ---------- 3) Heutigen Wochentag in den Öffnungszeiten hervorheben ---------- */
+(function heutigenTagMarkieren() {
+  // 0 = Sonntag, 1 = Montag ... 6 = Samstag
+  const heute = new Date().getDay();
+  const zeilen = document.querySelectorAll('.zeiten-box .zeit-zeile .tag');
+  zeilen.forEach(tag => {
+    const text = tag.textContent.toLowerCase();
+    const istWerktag = (heute >= 1 && heute <= 5) && text.includes('montag');
+    const istSamstag = (heute === 6) && text.includes('samstag');
+    const istSonntag = (heute === 0) && text.includes('sonntag');
+    if (istWerktag || istSamstag || istSonntag) {
+      tag.classList.add('heute');
+      tag.textContent = tag.textContent + ' (heute)';
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
